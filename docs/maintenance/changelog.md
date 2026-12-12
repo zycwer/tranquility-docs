@@ -7,6 +7,30 @@ slug: /changelog
 
 本页汇总本 fork 相较原仓库（hooozen/hexo-theme-tranquility）的演进摘要。完整的发布说明请参考 [GitHub Releases](https://github.com/zycwer/hexo-theme-tranquility/releases)。
 
+## v1.9.1 — 体积与加载性能优化
+
+> 本版本聚焦性能与 Hexo 8 适配，无新增功能、无配置项变更；唯一要求变化为 Node.js ≥ 20.19。
+
+### 优化
+
+- **CSS**：消除重复产物，代码高亮样式仅在文章页加载，可选首页区块按开关编译，默认开启压缩；默认配置下 CSS 总量约 62KB → 34KB
+- **按需加载**：Mermaid / MathJax 仅在正文实际包含图表或公式时加载，并改为 `defer` / `async` 非阻塞；无图表或公式的文章不再请求对应脚本
+- **搜索索引**：改为构建期生成的纯文本并解码 HTML 实体，索引更小、摘要更干净，前端不再逐篇处理 HTML
+- **依赖**：字体相关依赖改为惰性加载；移除 `moment` 与 `hexo-renderer-nunjucks`（渲染器由主题内置注册）
+- **安全策略**：CSP 与 `preconnect` 仅在实际启用 CDN 功能时收集
+
+### 修复
+
+- `color_mode_time.start` / `end` 为 `0`（午夜）时被默认值覆盖
+- 分类页图标路径错误（`/images/icon-code.svg`）
+- 时间线条目未配置图标时产生一次无效图片请求
+- PWA 与 `favicon.android_manifest` 同时开启时重复输出 `manifest` 链接
+
+### 兼容性
+
+- 要求 Node.js **≥ 20.19**（Hexo 8 的最低要求）
+- 升级方式：`npm install hexo-theme-tranquility@latest`
+
 ## v1.9.0 — 归档页、樱花与音乐播放器
 
 > v1.8.0 因发布流程失误已从 npm 弃用（deprecated），请勿安装；其内容已并入本版本。

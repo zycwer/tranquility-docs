@@ -7,6 +7,30 @@ slug: /changelog
 
 This page summarizes the per-version changes since the fork. For the full diff between versions, see the [GitHub Releases](https://github.com/zycwer/hexo-theme-tranquility/releases) page.
 
+## v1.9.1 — Size & Loading Performance
+
+> This release focuses on performance and Hexo 8 compatibility. There are no new features and no config changes; the only requirement change is Node.js ≥ 20.19.
+
+### Improvements
+
+- **CSS**: removed duplicate outputs, moved code-highlight styles to post pages only, conditionally compiled optional homepage sections, and enabled compression by default; default CSS drops from ~62KB to ~34KB
+- **Lazy loading**: Mermaid / MathJax are only requested by posts that actually contain diagrams or formulas, and load with `defer` / `async`
+- **Search index**: generated as plain text at build time with HTML entities decoded — smaller index, cleaner snippets, no per-post HTML processing in the browser
+- **Dependencies**: font dependencies are loaded lazily; removed `moment` and `hexo-renderer-nunjucks` (the renderer is registered by the theme itself)
+- **Security**: CSP and `preconnect` only include the CDN when a CDN-based feature is enabled
+
+### Fixes
+
+- `color_mode_time.start` / `end` set to `0` (midnight) were overridden by defaults
+- Wrong category icon path (`/images/icon-code.svg`)
+- Timeline entries without an icon triggered a useless image request
+- Duplicate `manifest` links when both PWA and `favicon.android_manifest` were enabled
+
+### Compatibility
+
+- Requires Node.js **≥ 20.19** (minimum for Hexo 8)
+- Upgrade with `npm install hexo-theme-tranquility@latest`
+
 ## v1.9.0 — Archive Page, Sakura & Music Player
 
 > v1.8.0 was deprecated on npm due to a release-process mistake; do not install it. Its content is included in this version.

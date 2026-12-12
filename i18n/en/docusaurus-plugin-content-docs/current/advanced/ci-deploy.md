@@ -153,5 +153,5 @@ Cache `node_modules` and Hexo cache in CI to speed up builds:
 
 - **RSS refresh**: "Recent Updates" cards fetch RSS at build time. Scheduled builds (`cron`) keep them fresh — a daily build is recommended.
 - **Environment variables**: to inject variables at build time (e.g. site URL), configure them in CI env or the platform's Environment Variables.
-- **Theme upgrade compatibility**: if CI build fails after a theme upgrade, check for breaking changes — see the [Upgrade Guide](../upgrade.md) and [Versioning](../versioning.md).
+- **Theme upgrade compatibility**: if CI build fails after a theme upgrade, check for breaking changes — see the [Upgrade Guide](../maintenance/upgrade.md) and [Versioning](../maintenance/versioning.md).
 - **Deploy tokens**: GitHub Pages deployment uses `id-token: write` (OIDC) — no long-lived PAT needed, more secure.

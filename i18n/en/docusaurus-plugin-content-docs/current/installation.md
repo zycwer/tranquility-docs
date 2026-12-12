@@ -6,9 +6,9 @@ sidebar_position: 2
 
 ## Prerequisites
 
-- [Node.js (>=16)](https://nodejs.org/)
+- [Node.js (>=20.19)](https://nodejs.org/)
 - [Git](https://git-scm.com/)
-- [Hexo](https://hexo.io/)
+- [Hexo 8+](https://hexo.io/)
 - A working Hexo blog
 
 If you're new to these, start with the [Hexo docs](https://hexo.io/docs/).
@@ -28,7 +28,7 @@ Both methods are functionally equivalent — pick whichever fits your workflow:
 
 ### 1. Install the theme
 
-Runtime dependencies (`hexo-pagination`, `moment`, `opentype.js`, etc.) are installed automatically with the theme:
+Runtime dependencies (`hexo-pagination`, `opentype.js`, `wawoff2`, etc.) are installed automatically with the theme. The Nunjucks renderer is registered by the theme itself, so no extra package is needed.
 
 ```sh
 cd hexo
@@ -43,12 +43,13 @@ Set the `theme` field to `tranquility` in your blog's root `_config.yml` (see [T
 theme: tranquility
 ```
 
-### 3. Remove conflicting dependencies
+### 3. Remove the conflicting dependency
 
-`hexo-generator-category` and `hexo-generator-archive` conflict with this theme's "Subpage" design and must be removed (npm cannot uninstall other packages automatically):
+`hexo-generator-category` conflicts with this theme's "Subpage" design and must be removed (npm cannot uninstall other packages automatically). Keep `hexo-generator-archive`, which powers the archive page:
 
 ```bash
-npm uninstall hexo-generator-category hexo-generator-archive
+npm uninstall hexo-generator-category
+npm install hexo-generator-archive
 ```
 
 ### 4. Theme configuration
@@ -81,11 +82,11 @@ theme: tranquility
 ### 3. Remove conflicting dependencies and install required ones
 
 ```bash
-npm uninstall hexo-generator-category hexo-generator-archive
-npm install hexo-pagination moment opentype.js
+npm uninstall hexo-generator-category
+npm install hexo-pagination hexo-renderer-stylus nunjucks opentype.js wawoff2 hexo-generator-archive
 ```
 
-`hexo-generator-category` and `hexo-generator-archive` conflict with this theme's "Subpage" design and must be removed.
+`hexo-generator-category` conflicts with this theme's "Subpage" design and must be removed; `hexo-generator-archive` powers `/archives/` and should be kept.
 
 ### 4. Theme configuration
 
@@ -136,5 +137,5 @@ See [npm-install | npm Docs](https://docs.npmjs.com/cli/v8/commands/npm-install)
 ## Next Steps
 
 - After installation, head to the [Configuration Overview](/docs/configuration) to personalize your site
-- For upgrading, see the [Upgrade Guide](./upgrade.md)
+- For upgrading, see the [Upgrade Guide](./maintenance/upgrade.md)
 - To understand the "Subpage" and "Tag" split, see [Design Philosophy](./design.md)

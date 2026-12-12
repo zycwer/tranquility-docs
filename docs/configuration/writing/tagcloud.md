@@ -1,12 +1,12 @@
 ---
-sidebar_position: 5
+sidebar_position: 6
 ---
 
 # 标签云
 
 标签云出现在每个子页的首页，用来展示该子页下文章的标签分布。标签云有两种形式：3D 动画云和静态标签云。
 
-![子页中的 3D 动画标签云](/img/tagcloud.png)
+![子页中的 3D 动画标签云](/img/tagcloud.webp)
 
 ## 配置
 

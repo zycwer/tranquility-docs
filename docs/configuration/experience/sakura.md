@@ -6,7 +6,7 @@ sidebar_position: 7
 
 全站装饰动画：花瓣自页面上方缓缓飘落，飘过正文上方，为站点增添一分氛围感。
 
-![首页樱花飘落效果](/img/sakura.png)
+![首页樱花飘落效果](/img/sakura.webp)
 
 ## 配置
 

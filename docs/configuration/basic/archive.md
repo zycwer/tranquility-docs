@@ -1,16 +1,16 @@
 ---
-sidebar_position: 14
+sidebar_position: 12
 ---
 
 # 归档页
 
 主题内置时间线式文章归档页（`/archives/`），按**年份分组**展示全部文章，适合读者按时间维度浏览你的全部内容。
 
-![归档页：按年份分组的时间线式文章列表](/img/archive.png)
+![归档页：按年份分组的时间线式文章列表](/img/archive.webp)
 
 ## 配置
 
-归档页由 Hexo 原生 `archive` 生成器提供（无需额外插件），主题负责渲染。是否在导航栏显示入口由 `nav.archive` 控制：
+归档页由 `hexo-generator-archive` 生成（`hexo init` 默认自带，请勿卸载），主题负责渲染。是否在导航栏显示入口由 `nav.archive` 控制：
 
 ```yml
 nav:

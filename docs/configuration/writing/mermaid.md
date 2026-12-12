@@ -1,12 +1,12 @@
 ---
-sidebar_position: 8
+sidebar_position: 9
 ---
 
 # Mermaid 增强
 
 Mermaid 是一个基于 JavaScript 的图表绘制工具，通过解析类 Markdown 的文本语法来实现图表的创建和动态修改。
 
-![Mermaid 渲染的流程图](/img/mermaid.png)
+![Mermaid 渲染的流程图](/img/mermaid.webp)
 
 ## 安装依赖
 
@@ -37,6 +37,10 @@ mermaid:
 | `mermaid.version` | Mermaid 版本号 |
 | `mermaid.url` | 可选，脚本完整 URL，覆盖默认 CDN 拼接；本地路径（如 `/vendors/mermaid.min.js`）或任意可达源均可 |
 | `mermaid.options` | 传给 Mermaid 的初始化选项 |
+
+## 按需加载
+
+只有正文中包含 Mermaid 图表的文章才会加载脚本，且以 `defer` 方式非阻塞加载；没有图表的文章不会产生任何 Mermaid 请求，也不会阻塞正文渲染。
 
 ## 自定义脚本源（CDN 不可达时）
 

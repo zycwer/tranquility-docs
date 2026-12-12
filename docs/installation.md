@@ -6,9 +6,9 @@ sidebar_position: 2
 
 ## 前置条件
 
-- [Node.js (>=16)](https://nodejs.org/)
+- [Node.js (>=20.19)](https://nodejs.org/)
 - [Git](https://git-scm.com/)
-- [Hexo](https://hexo.io/)
+- [Hexo 8+](https://hexo.io/)
 - 一个可用的 Hexo 博客
 
 如果你还不了解以上内容，请从 [Hexo 文档](https://hexo.io/zh-cn/docs/) 获取相关帮助。
@@ -28,7 +28,7 @@ sidebar_position: 2
 
 ### 1. 安装主题
 
-运行时依赖（`hexo-pagination`、`moment`、`opentype.js` 等）会随主题自动装齐：
+运行时依赖（`hexo-pagination`、`opentype.js`、`wawoff2` 等）会随主题自动装齐；Nunjucks 渲染器由主题内置注册，无需额外安装。
 
 ```sh
 cd hexo
@@ -45,10 +45,11 @@ theme: tranquility
 
 ### 3. 移除冲突依赖
 
-`hexo-generator-category` 与 `hexo-generator-archive` 与本主题的「子页」设计冲突，必须移除（npm 无法自动卸载别的包）：
+`hexo-generator-category` 与本主题的「子页」设计冲突，必须移除（npm 无法自动卸载别的包）；归档页依赖 `hexo-generator-archive`，请保留：
 
 ```bash
-npm uninstall hexo-generator-category hexo-generator-archive
+npm uninstall hexo-generator-category
+npm install hexo-generator-archive
 ```
 
 ### 4. 主题配置
@@ -81,11 +82,11 @@ theme: tranquility
 ### 3. 移除冲突依赖并安装必要依赖
 
 ```bash
-npm uninstall hexo-generator-category hexo-generator-archive
-npm install hexo-pagination moment opentype.js
+npm uninstall hexo-generator-category
+npm install hexo-pagination hexo-renderer-stylus nunjucks opentype.js wawoff2 hexo-generator-archive
 ```
 
-`hexo-generator-category` 与 `hexo-generator-archive` 与本主题的「子页」设计冲突，必须移除。
+`hexo-generator-category` 与本主题的「子页」设计冲突，必须移除；`hexo-generator-archive` 用于生成 `/archives/` 归档页，请保留。
 
 ### 4. 主题配置
 
@@ -136,5 +137,5 @@ npm install a_third_module
 ## 下一步
 
 - 完成安装后，前往[配置总览](/docs/configuration)个性化你的站点
-- 主题升级方式见[升级指南](./upgrade.md)
+- 主题升级方式见[升级指南](./maintenance/upgrade.md)
 - 想了解「子页」与「标签」的设计分工，见[设计逻辑](./design.md)

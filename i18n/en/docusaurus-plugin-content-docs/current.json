@@ -1,0 +1,62 @@
+{
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  },
+  "sidebar.tranquilitySidebar.category.configuration": {
+    "message": "Configuration",
+    "description": "The label for category '配置' in sidebar 'tranquilitySidebar'"
+  },
+  "sidebar.tranquilitySidebar.category.configuration.link.generated-index.description": {
+    "message": "Complete configuration options for the Tranquility theme.",
+    "description": "The generated-index page description for category '配置' in sidebar 'tranquilitySidebar'"
+  },
+  "sidebar.tranquilitySidebar.category.basic": {
+    "message": "Basics",
+    "description": "The label for category '基础配置' in sidebar 'tranquilitySidebar'"
+  },
+  "sidebar.tranquilitySidebar.category.basic.link.generated-index.description": {
+    "message": "Site mode, homepage, navbar, announcement, projects, skills, about page, timeline, footer and other basic options.",
+    "description": "The generated-index page description for category '基础配置' in sidebar 'tranquilitySidebar'"
+  },
+  "sidebar.tranquilitySidebar.category.writing": {
+    "message": "Writing",
+    "description": "The label for category '写作功能' in sidebar 'tranquilitySidebar'"
+  },
+  "sidebar.tranquilitySidebar.category.writing.link.generated-index.description": {
+    "message": "Post cover, TOC, excerpt, pin, related posts, tag cloud, code highlighting, math formulas and Mermaid diagrams.",
+    "description": "The generated-index page description for category '写作功能' in sidebar 'tranquilitySidebar'"
+  },
+  "sidebar.tranquilitySidebar.category.seo": {
+    "message": "SEO & Discoverability",
+    "description": "The label for category 'SEO 与可发现性' in sidebar 'tranquilitySidebar'"
+  },
+  "sidebar.tranquilitySidebar.category.seo.link.generated-index.description": {
+    "message": "Open Graph, JSON-LD structured data, sitemap, robots.txt, RSS auto-discovery and search.",
+    "description": "The generated-index page description for category 'SEO 与可发现性' in sidebar 'tranquilitySidebar'"
+  },
+  "sidebar.tranquilitySidebar.category.experience": {
+    "message": "Performance & Experience",
+    "description": "The label for category '性能与体验' in sidebar 'tranquilitySidebar'"
+  },
+  "sidebar.tranquilitySidebar.category.experience.link.generated-index.description": {
+    "message": "Dark mode, PWA, accessibility motion degradation, font loading optimization, security policy, asset fingerprinting, sakura decoration and the music player.",
+    "description": "The generated-index page description for category '性能与体验' in sidebar 'tranquilitySidebar'"
+  },
+  "sidebar.tranquilitySidebar.category.advanced": {
+    "message": "Advanced & Integrations",
+    "description": "The label for category '进阶与集成' in sidebar 'tranquilitySidebar'"
+  },
+  "sidebar.tranquilitySidebar.category.advanced.link.generated-index.description": {
+    "message": "Custom styles and layouts, script injection, plus integrations for comments, analytics, CDN and CI/CD.",
+    "description": "The generated-index page description for category '进阶与集成' in sidebar 'tranquilitySidebar'"
+  },
+  "sidebar.tranquilitySidebar.category.maintenance": {
+    "message": "Version & Maintenance",
+    "description": "The label for category '版本与维护' in sidebar 'tranquilitySidebar'"
+  },
+  "sidebar.tranquilitySidebar.category.maintenance.link.generated-index.description": {
+    "message": "Theme upgrade steps, changelog, and semantic versioning rules.",
+    "description": "The generated-index page description for category '版本与维护' in sidebar 'tranquilitySidebar'"
+  }
+}

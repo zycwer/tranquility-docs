@@ -6,7 +6,7 @@ sidebar_position: 8
 
 在站点左下角挂载 [APlayer](https://aplayer.js.org) 迷你音乐播放器，支持歌单、切歌与**跨页记忆播放进度**。
 
-![首页左下角的迷你音乐播放器](/img/music.png)
+![首页左下角的迷你音乐播放器](/img/music.webp)
 
 ## 配置
 

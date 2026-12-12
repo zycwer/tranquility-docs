@@ -1,0 +1,10 @@
+{
+  "key": "maintenance",
+  "label": "版本与维护",
+  "position": 7,
+  "link": {
+    "type": "generated-index",
+    "description": "主题升级方式、更新日志与版本号语义化规则。",
+    "slug": "maintenance"
+  }
+}

@@ -6,7 +6,7 @@ sidebar_position: 6
 
 Enable the search feature via the theme config:
 
-![Search overlay: opened from the navbar search icon](/img/search.png)
+![Search overlay: opened from the navbar search icon](/img/search.webp)
 
 ```yml
 search:

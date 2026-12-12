@@ -1,12 +1,12 @@
 ---
-sidebar_position: 8
+sidebar_position: 9
 ---
 
 # Mermaid Enhancement
 
 Mermaid is a JavaScript-based diagramming tool that parses Markdown-like text syntax to create and dynamically modify diagrams.
 
-![Flowchart rendered by Mermaid](/img/mermaid.png)
+![Flowchart rendered by Mermaid](/img/mermaid.webp)
 
 ## 1. Install the dependency
 
@@ -24,6 +24,10 @@ mermaid:
   options:
     startOnload: true
 ```
+
+### Lazy loading
+
+The script is only requested by posts that actually contain a Mermaid block, and it is loaded with `defer` so it never blocks the article body. Posts without diagrams make no Mermaid request at all.
 
 ### Custom script source
 

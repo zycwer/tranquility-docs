@@ -1,9 +1,10 @@
 {
+  "key": "basic",
   "label": "基础配置",
-  "position": 1,
+  "position": 2,
   "link": {
     "type": "generated-index",
-    "description": "站点模式、首页、导航、公告、项目、技能、关于页、时间线、页脚等基础配置项。",
+    "description": "站点模式、首页、导航、子页、关于页、时间线、最近更新、项目、技能、公告、归档、页脚与赞赏等基础配置项。",
     "slug": "configuration/basic"
   }
 }

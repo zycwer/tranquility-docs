@@ -53,10 +53,12 @@ sidebar_position: 1
 
 本仓库是 [hooozen/hexo-theme-tranquility](https://github.com/hooozen/hexo-theme-tranquility) 的 fork。原仓库已于 2026 年 6 月归档、停止维护，本 fork 在其基础上持续维护并持续新增特性、修复缺陷，主要演进包括：一言 Slogan、文章驱动时间线、Hexo 原生关于页、构建时 RSS 聚合的「最近更新」、运行时深色模式、Open Graph / JSON-LD / sitemap / robots.txt / RSS 自动发现、PWA、图片懒加载、回到顶部按钮、无障碍降级、字体加载优化、安全加固（XSS / CSP / 注入防护）、项目展示、技能展示、公告横幅、建站时长统计、归档页、樱花飘落装饰动画、音乐播放器等。
 
-完整的版本演进见[更新日志](./changelog.md)与 [Releases](https://github.com/zycwer/hexo-theme-tranquility/releases)。
+完整的版本演进见[更新日志](./maintenance/changelog.md)与 [Releases](https://github.com/zycwer/hexo-theme-tranquility/releases)。
 
 ## 下一步
 
 - [安装主题](./installation.md) —— npm 一分钟上手
 - [配置](./configuration/basic/homepage.md) —— 个性化你的站点
+- [Front-matter 速查](./configuration/front-matter.md) —— 文章字段一览
 - [设计逻辑](./design.md) —— 理解「子页」与「标签」的分工
+- [常见问题](./faq.md) —— 遇到问题先看这里

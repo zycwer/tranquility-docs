@@ -53,10 +53,12 @@ This design serves two needs: a **homepage that showcases personal identity**, a
 
 This repository is a fork of [hooozen/hexo-theme-tranquility](https://github.com/hooozen/hexo-theme-tranquility). The original repository was archived in June 2026 and is no longer maintained. This fork continues maintenance, adding features and fixing bugs on top of the original, including: Hitokoto slogan, article-driven timeline, Hexo native about page, build-time RSS-aggregated "Recent Updates", runtime dark mode, Open Graph / JSON-LD / sitemap / robots.txt / RSS auto-discovery, PWA, lazy image loading, back-to-top button, accessibility degradation, font loading optimization, security hardening (XSS / CSP / injection protection), projects showcase, skills display, announcement banner, site uptime counter, archive page, sakura falling decoration, music player, and more.
 
-See the [Changelog](./changelog.md) and [Releases](https://github.com/zycwer/hexo-theme-tranquility/releases) for the full version history.
+See the [Changelog](./maintenance/changelog.md) and [Releases](https://github.com/zycwer/hexo-theme-tranquility/releases) for the full version history.
 
 ## Next Steps
 
 - [Install the theme](./installation.md) — up and running with npm in a minute
 - [Configuration](./configuration/basic/homepage.md) — personalize your site
+- [Front-matter reference](./configuration/front-matter.md) — every post field at a glance
 - [Design Philosophy](./design.md) — understand the "Subpage" and "Tag" split
+- [FAQ](./faq.md) — check here first when something goes wrong

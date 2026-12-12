@@ -1,12 +1,12 @@
 ---
-sidebar_position: 11
+sidebar_position: 9
 ---
 
 # 项目展示
 
 在首页展示你的项目卡片，适合个人主页呈现作品集。数据在**构建时静态渲染**，无任何外部请求。
 
-![首页「我的项目」卡片区块](/img/projects.png)
+![首页「我的项目」卡片区块](/img/projects.webp)
 
 ## 配置
 

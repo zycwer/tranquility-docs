@@ -1,12 +1,12 @@
 ---
-sidebar_position: 13
+sidebar_position: 11
 ---
 
 # Announcement Banner
 
 Show a dismissible announcement bar below the navbar **site-wide** — great for site notices, article teasers, or events.
 
-![Announcement banner: dismissible bar below the navbar](/img/announcement.png)
+![Announcement banner: dismissible bar below the navbar](/img/announcement.webp)
 
 ## Configuration
 

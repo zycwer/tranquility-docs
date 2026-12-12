@@ -6,7 +6,7 @@ sidebar_position: 7
 
 A site-wide decorative animation: petals drift gently from the top of the page, floating above the content to add a touch of atmosphere.
 
-![Sakura petals falling on the homepage](/img/sakura.png)
+![Sakura petals falling on the homepage](/img/sakura.webp)
 
 ## Configuration
 

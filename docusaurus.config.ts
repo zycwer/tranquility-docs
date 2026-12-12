@@ -5,13 +5,15 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'Tranquility 主题',
+  title: 'Tranquility',
   tagline: '一款为个人主页及多学科领域博主设计的 Hexo 主题',
   favicon: 'img/favicon.ico',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
     v4: true,
+    // 启用 SWC/Rspack 构建（依赖 @docusaurus/faster），显著缩短构建时间
+    faster: true,
   },
 
   // 生产环境 URL（自定义域名）
@@ -19,7 +21,14 @@ const config: Config = {
   baseUrl: '/',
 
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
+  // 锚点写错也直接构建失败（v4 将默认 throw）
+  onBrokenAnchors: 'throw',
+  // 相对 .md 链接写错时直接构建失败（配置已迁移到 markdown.hooks，见 v4 变更）
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'throw',
+    },
+  },
 
   // 中英双语：默认中文，英文作为另一可用语言
   i18n: {
@@ -43,13 +52,21 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
-          // 「编辑此页」指向主题仓库的 docs 目录
+          // 「编辑此页」指向文档仓库（tranquility-docs）
           editUrl: 'https://github.com/zycwer/tranquility-docs/tree/main/',
           // 顶部版本下拉（本项目迭代较快）
           includeCurrentVersion: true,
+          // 读取 Git 最后更新时间：页面展示「最后更新」，sitemap 同时输出 lastmod
+          showLastUpdateTime: true,
         },
         // 文档站不需要 blog
         blog: false,
+        // sitemap 附带 Git 最后更新时间，便于搜索引擎判断内容新鲜度
+        sitemap: {
+          lastmod: 'date',
+          changefreq: 'weekly',
+          priority: 0.5,
+        },
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -60,6 +77,12 @@ const config: Config = {
   themeConfig: {
     // 社交分享卡片图
     image: 'img/docusaurus-social-card.jpg',
+    metadata: [
+      {
+        name: 'keywords',
+        content: 'Hexo, Hexo 主题, tranquility, 致远, 个人主页, 博客主题, 多领域博客',
+      },
+    ],
     colorMode: {
       defaultMode: 'light',
       respectPrefersColorScheme: true,
@@ -79,6 +102,11 @@ const config: Config = {
         },
         {
           type: 'localeDropdown',
+          position: 'right',
+        },
+        {
+          href: 'https://zycwer.github.io/hexo-theme-tranquility/',
+          label: '演示站',
           position: 'right',
         },
         {
@@ -117,6 +145,10 @@ const config: Config = {
             },
             {
               label: '更新日志',
+              to: '/docs/changelog',
+            },
+            {
+              label: 'Release 记录',
               href: 'https://github.com/zycwer/hexo-theme-tranquility/releases',
             },
             {

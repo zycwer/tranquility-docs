@@ -153,5 +153,5 @@ CI 构建可缓存 `node_modules` 与 Hexo 缓存以加速：
 
 - **RSS 刷新**：「最近更新」卡片在构建时抓取 RSS，定时构建（`cron`）可保证卡片及时更新，建议每天构建一次。
 - **环境变量**：如需在构建时注入变量（如站点 URL），在 CI 的 env 或平台的 Environment Variables 中配置。
-- **主题升级兼容**：CI 构建失败时，检查是否为主题升级引入的 breaking change，参考[升级指南](../upgrade.md)与[版本号命名](../versioning.md)。
+- **主题升级兼容**：CI 构建失败时，检查是否为主题升级引入的 breaking change，参考[升级指南](../maintenance/upgrade.md)与[版本号命名](../maintenance/versioning.md)。
 - **部署令牌**：GitHub Pages 部署使用 `id-token: write`（OIDC），无需长期 PAT，更安全。

@@ -1,12 +1,12 @@
 ---
-sidebar_position: 7
+sidebar_position: 8
 ---
 
 # Math Formulas
 
 The theme offers two ways to enable LaTeX math formula support. Both require the following setup first:
 
-![Inline and block formulas rendered by MathJax](/img/math.png)
+![Inline and block formulas rendered by MathJax](/img/math.webp)
 
 - **Remove** Hexo's default markdown renderer `hexo-renderer-marked` and install `hexo-renderer-pandoc`. Remove any other markdown renderers as well!
 
@@ -37,6 +37,8 @@ mathjax: https://registry.npmmirror.com/mathjax/3.2.2/files/es5/tex-svg.js
 ```
 
 When the script source is unreachable, the theme shows a visible failure notice at the top of the post body (instead of waiting forever), keeping the raw text readable.
+
+> **Lazy loading**: MathJax is only requested when the article body contains TeX delimiters (`$...$`, `$$...$$`, `\(...\)`, `\[...\]`, `\begin{...}`). Code blocks are removed before detection, so a `$` in a shell prompt or template string does not trigger it. The script is loaded with `async` and does not block the article.
 
 > The theme injects a config before the script loads, enabling `$...$` inline math and `$$...$$` display math by default (MathJax 3 does not recognize the `$` delimiter out of the box). If you define your own `window.MathJax` config, the theme will not override it.
 >

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 中英双语各自生成 sitemap，这里聚合为索引供搜索引擎抓取 -->
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://docs.qwrcb.top/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://docs.qwrcb.top/en/sitemap.xml</loc>
+  </sitemap>
+</sitemapindex>

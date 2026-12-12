@@ -1,12 +1,12 @@
 ---
-sidebar_position: 13
+sidebar_position: 11
 ---
 
 # 公告横幅
 
 在**全站**导航栏下方展示一条可关闭的公告，适合发布站点通知、新文章预告或活动信息。
 
-![公告横幅：导航栏下方可关闭的公告条](/img/announcement.png)
+![公告横幅：导航栏下方可关闭的公告条](/img/announcement.webp)
 
 ## 配置
 

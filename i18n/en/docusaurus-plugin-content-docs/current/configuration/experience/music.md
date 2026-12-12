@@ -6,7 +6,7 @@ sidebar_position: 8
 
 Mounts a mini [APlayer](https://aplayer.js.org) music player in the bottom-left corner of your site, with playlist support and **playback position memory across pages**.
 
-![Mini music player in the bottom-left corner of the homepage](/img/music.png)
+![Mini music player in the bottom-left corner of the homepage](/img/music.webp)
 
 ## Configuration
 

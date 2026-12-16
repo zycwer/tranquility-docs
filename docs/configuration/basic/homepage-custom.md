@@ -19,7 +19,6 @@ index: # 配置首页个性化内容
       - 酒入豪肠，七分酿成了月光
       - 余下的三分啸成剑气
       - 绣口一吐，就半个盛唐
-    source: 余光中《寻李白》
     description:
       - 这是一份写给「宁静」的答卷
       - 不追热点，不加繁饰
@@ -35,8 +34,7 @@ index: # 配置首页个性化内容
 | `index.photo` | 首页个人照片地址 |
 | `index.about.title` | 首页关于区块标题 |
 | `index.about.quote` | 引用诗句，按行展示，使用更大字号与粗体 |
-| `index.about.source` | 诗句出处，展示在诗句下方，可留空 |
-| `index.about.description` | 说明文案，按行展示，字号与颜色弱于诗句 |
+| `index.about.description` | 底部说明文案，按行展示，以灰色小字呈现 |
 | `index.about.text` | 旧版单块正文，兼容保留；配置 `quote` 后不再生效 |
 
 > `quote` / `description` 中的每个非空项渲染为一段，无需用空字符串手动制造行距。

@@ -40,12 +40,12 @@ zh_font:
 
 ## 霞鹜文楷（楷体点缀）
 
-为了让排版更有节奏，主题在首屏诗句与文章引用（`blockquote`）处使用楷体，与正文宋体形成对比。默认通过 CDN 加载霞鹜文楷，并且只在首页请求字体样式表，字体文件按 `unicode-range` 切分、仅下载实际用到的字形。
+为了让排版更有节奏，主题在首屏诗句、文章引用（`blockquote`）与小字处使用楷体，与正文宋体形成对比。默认通过 CDN 加载霞鹜文楷，样式表全站异步加载，字体文件按 `unicode-range` 切分、仅下载实际用到的字形。
 
 ```yml
 kai_font:
   enable: true
-  webfont: true # true=首页从 CDN 加载霞鹜文楷；false=仅使用访客系统楷体
+  webfont: true # true=全站异步加载霞鹜文楷；false=仅使用访客系统楷体
   css_url: # 自定义字体样式表地址，留空按 cdn 配置自动拼接
 ```
 

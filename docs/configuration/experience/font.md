@@ -14,7 +14,7 @@ sidebar_position: 4
 zh_font:
   enable: true
   fontName: sourceHanSerif
-  type: woff # 输出格式：woff（推荐，体积约为 ttf 一半）| ttf
+  type: woff2 # 输出格式：woff2（推荐，体积约为 woff 的 70%）| woff | ttf
   style:
     - normal
     - bold
@@ -26,18 +26,36 @@ zh_font:
 | --- | --- |
 | `zh_font.enable` | 是否开启自定义字体 |
 | `zh_font.fontName` | 字体名称 |
-| `zh_font.type` | 输出格式：`woff`（推荐，体积约为 `ttf` 的一半）或 `ttf` |
+| `zh_font.type` | 输出格式：`woff2`（推荐，体积最小）、`woff` 或 `ttf` |
 | `zh_font.style` | 启用的字重，如 `normal`、`bold` |
 
 ## 替换字体文件
 
 可以通过替换主题目录下 `_font/` 目录中的字体文件来使用自己喜欢的字体。主题内置 `_font/` 目录中包含以下文件：
 
-- `normal.ttf` —— 常规字重
-- `bold.ttf` —— 粗体字重
-- `regular.ttf` —— 另一种字重
+- `normal.woff2` —— 常规字重
+- `bold.woff2` —— 粗体字重
 
 构建时主题会自动从这些字体文件中提取页面实际用到的字形并打包成子字体。替换字体后，产物字体的内容哈希会随之变化，引用 URL 的 `?v=` 指纹自动更新，访客浏览器缓存不会残留旧字体。
+
+## 霞鹜文楷（楷体点缀）
+
+为了让排版更有节奏，主题在首屏诗句与文章引用（`blockquote`）处使用楷体，与正文宋体形成对比。默认通过 CDN 加载霞鹜文楷，并且只在首页请求字体样式表，字体文件按 `unicode-range` 切分、仅下载实际用到的字形。
+
+```yml
+kai_font:
+  enable: true
+  webfont: true # true=首页从 CDN 加载霞鹜文楷；false=仅使用访客系统楷体
+  css_url: # 自定义字体样式表地址，留空按 cdn 配置自动拼接
+```
+
+| 字段 | 说明 |
+| --- | --- |
+| `kai_font.enable` | 是否启用楷体点缀 |
+| `kai_font.webfont` | 是否加载霞鹜文楷 Web 字体；关闭后回退到系统楷体（Kaiti SC / KaiTi / AR PL UKai），无外部请求 |
+| `kai_font.css_url` | 自定义字体样式表地址，留空则按 `cdn` 自动拼接 npmmirror / jsDelivr 地址 |
+
+> 替换 `kai_font.css_url` 时，样式表中的 `@font-face` 家族名需包含 `LXGW WenKai`，否则字体栈无法匹配。CSP 会在开启 `webfont` 时自动放行 CDN 的样式与字体来源。
 
 ## font-display: swap 与 preload 优化
 

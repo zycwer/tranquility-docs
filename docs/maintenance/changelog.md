@@ -7,6 +7,33 @@ slug: /changelog
 
 本页汇总本 fork 相较原仓库（hooozen/hexo-theme-tranquility）的演进摘要。完整的发布说明请参考 [GitHub Releases](https://github.com/zycwer/hexo-theme-tranquility/releases)。
 
+## v1.9.2 — 字体体系与关于区块重构
+
+> 本版本聚焦排版与字体一致性，新增配置均为可选，旧配置继续生效。
+
+### 新功能
+
+- **首页关于区块**：诗句与说明文案分层渲染，新增 `index.about.quote`、`index.about.description` 配置；旧 `index.about.text` 兼容保留
+- **楷体点缀**：首屏诗句、文章引用与小字使用霞鹜文楷，新增 `kai_font` 配置；默认按需加载 Web 字体，可关闭外链改用系统楷体
+- **响应式**：关于区块在 PC / Pad 双栏、手机单栏堆叠，标题与文字居中，避免窄栏拆词
+
+### 优化
+
+- **字体统一**：正文与标题统一为宋体衬线字体栈（Georgia + Songti SC / SimSun / Noto Serif CJK），表单控件继承，不再出现黑体
+- **样式体积**：清理 `@extend` 产生的无效组合选择器，移除空 `url('')` 请求与重复字体规则
+- **按需加载**：文楷样式表异步加载并降低请求优先级，字体按 `unicode-range` 只下载实际用到的字形；分类页无标签时不再加载标签云脚本
+
+### 修复
+
+- 行间公式 `.math.display` 拼写错误导致块级样式失效
+- 固定导航下公告条被遮挡；手机端首屏长标题溢出
+- 演示站文章内链与音乐封面缺少站点子路径导致的 404
+- 搜索清空按钮无法用键盘操作，关闭弹窗后焦点未归还
+
+### 兼容性
+
+- 升级方式：`npm install hexo-theme-tranquility@latest`
+
 ## v1.9.1 — 体积与加载性能优化
 
 > 本版本聚焦性能与 Hexo 8 适配，无新增功能、无配置项变更；唯一要求变化为 Node.js ≥ 20.19。
